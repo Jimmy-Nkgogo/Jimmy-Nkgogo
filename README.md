@@ -7,8 +7,8 @@
 
 Building software solutions, automating business processes, and exploring intelligent automation.
 
-[![GitHub followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=social)](https://github.com/YOUR_USERNAME)
-[![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=social)](https://github.com/YOUR_USERNAME)
+[![GitHub followers](https://img.shields.io/github/followers/Jimmy-Nkgogo?style=social)](https://github.com/Jimmy-Nkgogo)
+[![GitHub stars](https://img.shields.io/github/stars/Jimmy-Nkgogo?style=social)](https://github.com/Jimmy-Nkgogo)
 
 </div>
 
@@ -58,9 +58,9 @@ Building software solutions, automating business processes, and exploring intell
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Jimmy-Nkgogo&show_icons=true&theme=tokyonight&include_all_commits=true" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&langs_count=8" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jimmy-Nkgogo&layout=compact&theme=tokyonight&langs_count=8" />
 
 </div>
 
@@ -70,7 +70,7 @@ Building software solutions, automating business processes, and exploring intell
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight" />
+<img src="https://streak-stats.demolab.com/?user=Jimmy-Nkgogo&theme=tokyonight" />
 
 </div>
 
@@ -78,7 +78,7 @@ Building software solutions, automating business processes, and exploring intell
 
 ## 📈 Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jimmy-Nkgogo&theme=tokyo-night)
 
 ---
 
